@@ -1,15 +1,19 @@
 {
   "files": {
-    "main.css": "/rock-paper-scissors-game-by-react/static/css/main.2caa117a.css",
-    "main.js": "/rock-paper-scissors-game-by-react/static/js/main.90bb8471.js",
-    "static/js/453.0a6ae434.chunk.js": "/rock-paper-scissors-game-by-react/static/js/453.0a6ae434.chunk.js",
-    "index.html": "/rock-paper-scissors-game-by-react/index.html",
-    "main.2caa117a.css.map": "/rock-paper-scissors-game-by-react/static/css/main.2caa117a.css.map",
-    "main.90bb8471.js.map": "/rock-paper-scissors-game-by-react/static/js/main.90bb8471.js.map",
-    "453.0a6ae434.chunk.js.map": "/rock-paper-scissors-game-by-react/static/js/453.0a6ae434.chunk.js.map"
+    "main.css": "/rock-paper-scissors-game-by-React/static/css/main.2caa117a.css",
+    "main.js": "/rock-paper-scissors-game-by-React/static/js/main.45a7f35a.js",
+    "static/js/453.0a6ae434.chunk.js": "/rock-paper-scissors-game-by-React/static/js/453.0a6ae434.chunk.js",
+    "static/media/choose.png": "/rock-paper-scissors-game-by-React/static/media/choose.97f1895e295d2514ceec.png",
+    "static/media/rock.png": "/rock-paper-scissors-game-by-React/static/media/rock.53cd12b6d6455d3fec0f.png",
+    "static/media/scissors.png": "/rock-paper-scissors-game-by-React/static/media/scissors.8ced44dd5dd75fdb9b92.png",
+    "static/media/paper.png": "/rock-paper-scissors-game-by-React/static/media/paper.0d7e5459955b5c29283f.png",
+    "index.html": "/rock-paper-scissors-game-by-React/index.html",
+    "main.2caa117a.css.map": "/rock-paper-scissors-game-by-React/static/css/main.2caa117a.css.map",
+    "main.45a7f35a.js.map": "/rock-paper-scissors-game-by-React/static/js/main.45a7f35a.js.map",
+    "453.0a6ae434.chunk.js.map": "/rock-paper-scissors-game-by-React/static/js/453.0a6ae434.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.2caa117a.css",
-    "static/js/main.90bb8471.js"
+    "static/js/main.45a7f35a.js"
   ]
 }
