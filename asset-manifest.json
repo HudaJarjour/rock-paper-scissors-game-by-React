@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/rock-paper-scissors-game-by-react/static/css/main.2caa117a.css",
+    "main.js": "/rock-paper-scissors-game-by-react/static/js/main.90bb8471.js",
+    "static/js/453.0a6ae434.chunk.js": "/rock-paper-scissors-game-by-react/static/js/453.0a6ae434.chunk.js",
+    "index.html": "/rock-paper-scissors-game-by-react/index.html",
+    "main.2caa117a.css.map": "/rock-paper-scissors-game-by-react/static/css/main.2caa117a.css.map",
+    "main.90bb8471.js.map": "/rock-paper-scissors-game-by-react/static/js/main.90bb8471.js.map",
+    "453.0a6ae434.chunk.js.map": "/rock-paper-scissors-game-by-react/static/js/453.0a6ae434.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2caa117a.css",
+    "static/js/main.90bb8471.js"
+  ]
+}
